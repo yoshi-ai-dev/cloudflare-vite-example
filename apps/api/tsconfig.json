@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "baseUrl": "./",
+    "target": "ESNext",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "strict": true,
+    "skipLibCheck": true,
+    "lib": ["ESNext"],
+    "jsx": "react-jsx",
+    "jsxImportSource": "hono/jsx",
+    "paths": {
+      "@yoshi-test/utils": ["../../packages/utils/src/index.ts"],
+      "@yoshi-test/utils/*": ["../../packages/utils/src/*"]
+    }
+  },
+  "include": ["src", "worker-configuration.d.ts"]
+}

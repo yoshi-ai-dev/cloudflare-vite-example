@@ -1,0 +1,30 @@
+{
+  "$schema": "../../node_modules/wrangler/config-schema.json",
+  "name": "integrations",
+  "main": "src/index.ts",
+  "compatibility_date": "2025-01-13",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "upload_source_maps": true,
+  "queues": {
+    "consumers": [
+      {
+        "queue": "integrations-queue-development",
+        "max_batch_size": 5
+      }
+    ]
+  },
+  "workflows": [
+    {
+      "name": "test-workflow-development",
+      "binding": "TEST_WORKFLOW",
+      "class_name": "TestWorkflow"
+    }
+  ],
+  "services": [
+    {
+      "binding": "API_SERVICE",
+      "service": "api"
+    }
+  ]
+}
